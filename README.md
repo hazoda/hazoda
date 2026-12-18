@@ -27,8 +27,24 @@ const dev = {
 
 ### • Stack
 
+**Linguagens**
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql,html,css,git,github,vscode" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,html,css" alt="linguagens" />
+</p>
+
+**Frameworks e bibliotecas**
+<p>
+  <img src="https://skillicons.dev/icons?i=nestjs,nextjs,react,vite,tailwind,fastapi,prisma,supabase" alt="frameworks" />
+</p>
+
+**Bancos de dados**
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="bancos de dados" />
+</p>
+
+**Ferramentas**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode" alt="ferramentas" />
 </p>
 
 ### • Projetos em destaque
