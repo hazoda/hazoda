@@ -78,7 +78,10 @@ Site profissional da psicóloga Izadora Lima.
   <a href="https://www.linkedin.com/in/daniel-martins-40a65b3a6">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:hazodawork@gmail.com">
+  <a href="https://instagram.com/Hazoda_Dev">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:hazodadev@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
 </p>
