@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/hazoda">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desenvolvedor+iniciante;Foco+em+back-end+com+Python;Praticando%2C+experimentando+e+documentando+minha+evolução" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Desenvolvedor+iniciante+em+evolução;Back-end+com+Python%2C+FastAPI+e+NestJS;Construo+sistemas+reais%2C+um+commit+por+vez;Praticando%2C+experimentando+e+documentando+minha+jornada" alt="Typing SVG" />
   </a>
 </p>
 
@@ -16,7 +16,7 @@ const dev = {
   apelido: "Hazoda",
   papel: "Desenvolvedor iniciante",
   foco: "back-end",
-  linguagem: "Python",
+  linguagens: ["Python", "TypeScript"],
   localizacao: "Goiânia, GO",
 };
 ```
@@ -57,6 +57,10 @@ Código privado.
 Sistema de propostas e pedidos para representantes comerciais.
 Código privado.
 
+**⚙️ task-manager-api**
+API REST de tarefas com autenticação JWT, CRUD, migrations e testes.
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) [Código](https://github.com/hazoda/task-manager-api)
+
 **🌐 site-izadora-psi**
 Site profissional da psicóloga Izadora Lima.
 ![badge](https://img.shields.io/badge/CSS-000?style=flat-square&logo=css3) [Código](https://github.com/hazoda/site-izadora-psi)
@@ -69,7 +73,7 @@ Site profissional da psicóloga Izadora Lima.
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hazoda&theme=tokyonight&hide_border=true" alt="Streak" />
+  <img src="https://streak-stats.demolab.com/?user=hazoda&theme=tokyonight&hide_border=true" alt="Streak" />
 </p>
 
 <p align="center"><i>Sempre aprendendo e construindo, uma linha de código por vez.</i></p>
