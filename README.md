@@ -5,38 +5,36 @@
 
 <p align="center">
   <a href="https://github.com/hazoda">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=640&lines=%3E+Back-end+com+Python%2C+FastAPI+e+NestJS;%3E+Do+modelo+do+banco+ao+deploy;%3E+Transformo+processos+reais+em+sistemas;%3E+Do+comportamento+humano+ao+c%C3%B3digo" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=640&lines=%3E+Back-end+com+Python%2C+FastAPI+e+NestJS;%3E+Do+modelo+do+banco+ao+deploy;%3E+Transformo+processos+reais+em+sistemas;%3E+git+commit+-m+%22mais+uma+feature%22" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=hazoda&label=visitas&color=7c3aed&style=flat-square" alt="visitas" />
   <img src="https://img.shields.io/badge/Goi%C3%A2nia%2C%20GO-0f172a?style=flat-square&logo=googlemaps&logoColor=22d3ee" alt="Goiânia" />
-  <img src="https://img.shields.io/badge/aberto%20a-est%C3%A1gio%20%C2%B7%20freelas%20%C2%B7%20open%20source-22d3ee?style=flat-square" alt="aberto a oportunidades" />
 </p>
 
 <!-- ============ SOBRE MIM ============ -->
 <h2>👋 Sobre mim</h2>
 
 ```python
-class Daniel:
-    apelido     = "hazoda"
-    papel       = "Desenvolvedor back-end"
-    linguagens  = ["Python", "TypeScript"]
-    base        = "Goiânia, GO"
-    background  = ["Análise do comportamento", "Educação"]
+class Hazoda(Developer):
+    stack = {
+        "back_end":  ["FastAPI", "NestJS", "Prisma", "SQLAlchemy"],
+        "front_end": ["Next.js", "React", "Tailwind"],
+        "dados":     ["PostgreSQL", "MySQL", "Redis", "Supabase"],
+        "infra":     ["Docker", "Vercel", "GitHub Actions"],
+    }
 
-    def agora(self):
-        return "Construindo um SaaS multi-restaurante com NestJS + Next.js"
+    def no_terminal_agora(self):
+        return ["pedidos em tempo real", "cobrança via Pix", "multiunidades"]
 
-    def proximo_passo(self):
-        return "Arquitetura de APIs, testes e boas práticas de código"
+    def gosta_de_resolver(self):
+        return "regra de negócio complicada virando código simples"
+
+    def __str__(self):
+        return "Se dá para automatizar, eu automatizo."
 ```
-
-- 🧠 Venho da **análise do comportamento e da educação**: olho para processos e pessoas antes de olhar para o código
-- ⚙️ Estudo programação há cerca de **1 ano**, com foco em **back-end**, e pego projetos **full stack** para dominar o fluxo completo
-- 🏗️ Prefiro **sistemas reais com usuários reais**: cada projeto abaixo resolve um problema de alguém
-- 📫 **Aberto a estágio, freelas e colaborações em open source**
 
 <!-- ============ STACK (ícones mantidos) ============ -->
 <h2>🛠️ Stack</h2>
