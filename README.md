@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22d3ee&height=230&section=header&text=Daniel%20Martins&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Back-end%20Developer%20%C2%B7%20Python%20%26%20TypeScript&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Daniel Martins" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:7c3aed,100:22d3ee&height=230&section=header&text=Daniel%20Martins&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Back-end%20Developer%20%C2%B7%20Python%20e%20TypeScript&descSize=20&descAlignY=58&animation=twinkling" width="100%" alt="Daniel Martins" />
 </p>
 
 <p align="center">
